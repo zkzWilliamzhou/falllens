@@ -2,8 +2,6 @@
 
 > **Install note (2026-12-03):** this project is not yet published to npm/PyPI. Install directly from GitHub until the first registry release.
 
-[![Version](https://img.shields.io/npm/v/falllens.svg)](https://npmjs.org/package/falllens)
-[![License](https://img.shields.io/npm/l/falllens.svg)](LICENSE)
 [![TypeScript](https://img.shields.io/badge/%3C%2F%3E-TypeScript-%230074c1.svg)](https://www.typescriptlang.org/)
 
 Capture and replay development sessions as structured data.
